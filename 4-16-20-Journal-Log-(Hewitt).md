@@ -1,0 +1,1 @@
+Yesterday, I created this (amazing) organization, and added an index.html, a template, and a README. Today, we filled in a form with our repo link, and officially signed up as partners.
