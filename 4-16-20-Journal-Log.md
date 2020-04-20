@@ -6,4 +6,4 @@ Hewitt had already set up our **group repository** last night and we **discussed
 
 ***
 
-![VS Code Icon](https://en.wikipedia.org/wiki/Visual_Studio_Code#/media/File:Visual_Studio_Code_1.35_icon.svg)
+![Visual Studio Code Icon](https://github.com/Y9-Coding-Collaberative-Project/Coronavirus-Dashboard/blob/master/wiki_photos/download.jpg)
