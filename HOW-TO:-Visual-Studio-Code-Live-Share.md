@@ -1,6 +1,6 @@
 # Hewitt:
 
-**Collaborate** live with others on the same code with a _Visual Studio Code_ extension [extension](https://docs.microsoft.com/en-us/visualstudio/liveshare/use/vscode), similar to sharing _Google Docs_:
+**Collaborate live** with others on the **same code** with a _Visual Studio Code_ [extension](https://docs.microsoft.com/en-us/visualstudio/liveshare/use/vscode), similar to sharing _Google Docs_:
 * **Install** the "[Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)" **extension** in your VS Code app.
 * On the **left menu bar**, an **icon** for Live Share will appear; **click** on it.
 * **Press** on the "start collaboration session" button in the Live Share menu; it will a few seconds to **load**.
