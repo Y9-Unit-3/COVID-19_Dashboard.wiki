@@ -1,5 +1,5 @@
 # Hewitt:
-### **Easily access** GitHub with the use of the _GitHub Desktop_ app, which **manages and syncs** code **between hard drives and a common GitHub repo**, similar to the _Google Drive_ desktop app. 
+**Easily access** GitHub with the use of the _GitHub Desktop_ app, which **manages and syncs** code **between hard drives and a common GitHub repo**, similar to the _Google Drive_ desktop app:
 * First, you have to install and set up the app if you don't already have.
   1. Use the **internet** to **go to the main** _GitHub Desktop_ [page](https://desktop.github.com/)
   2. **Click** the download **button**, which will **prompt** the download of a **zip file** onto your computer.
