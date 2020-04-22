@@ -6,6 +6,8 @@
 
 [4/20/20](https://github.com/Y9-Unit-3/Coronavirus-Dashboard/wiki/4-20-20-Journal-Log)
 
+[4/22/20](https://github.com/Y9-Unit-3/Coronavirus-Dashboard/wiki/4-22-20-Journal-Log)
+
 # HOW TO:
 
 [GitHub Desktop](https://github.com/Y9-Unit-3/Coronavirus-Dashboard/wiki/HOW-TO:-GitHub-Desktop)
