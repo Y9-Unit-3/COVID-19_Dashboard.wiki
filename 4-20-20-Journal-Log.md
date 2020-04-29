@@ -4,6 +4,6 @@ On the weekend, I talked with Cameron and **scheduled** (using _Google Calendar_
 2. Next, upon learning photos on a wiki **can only be referenced through the web** (as opposed to **dragging files from our computer** onto the wiki, like on _Google Sites_), Cameron and I **created a new folder** in our **GitHub repo**, tested **uploading some blog photos** onto it; then added them to our wiki to help **enhance its overall quality**.
 3. Also, we created a _Google Doc_ for **shared brainstorming about our design**.
 4. Lastly, we started a **brief collaboration session**:
-  * adding a **footer**, with a **simple "last refreshed" function**;
-  * experimenting with **styles**;
-  * and analyzing Mr. Hoel's example website to **test** the **mapping capabilities** of _Leaflet_.
+   * adding a **footer**, with a **simple "last refreshed" function**;
+   * experimenting with **styles**;
+   * and analyzing Mr. Hoel's example website to **test** the **mapping capabilities** of _Leaflet_.
