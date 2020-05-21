@@ -1,2 +1,0 @@
-# Cameron
-today I finished the about us page my using some **css**. Earlier I had decided that I would use **flipcards** to add a bit of interactivity so that when you **hover** over our images it displays some information about us and our coding experience. I was encountering some problems with the **formatting/organization** of the page so I established a **grid** for the two flipcards so that they are spaced evenly. Lastly, I had a short write up about the goal of the website and the techniques we used to accomplish it.
