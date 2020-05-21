@@ -16,7 +16,7 @@
 
 [5/15/20](https://github.com/Y9-Unit-3/Coronavirus-Dashboard/wiki/5-15-20-Journal-Log)
 
-[5/20/20](https://github.com/Y9-Unit-3/Coronavirus-Dashboard/wiki/5-20-20-Journal-Log)
+[5/21/20](https://github.com/Y9-Unit-3/Coronavirus-Dashboard/wiki/5-21-20-Journal-Log)
 
 # HOW TO:
 
