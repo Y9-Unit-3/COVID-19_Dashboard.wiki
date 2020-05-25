@@ -1,0 +1,3 @@
+# Cameron
+
+today was our last work day. We did two video calls one mid afternoon and another after dinner in order to deliver the finishing touches on our dashboard. Firstly whilst Hewitt was working on a **table** for the index, I was finishing the about the virus page by writing a few short paragraphs relating to the virus and **embedding** two videos related to the virus. After I finished I worked on styling the **table** by adding a border and styling the button
